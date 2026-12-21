@@ -65,7 +65,7 @@ The AI agent understands user requests and invokes the appropriate functions to 
  1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/movie-ticket-booking-agent.git
+git clone https://github.com/Tharneish/movie-ticket-booking-agent.git
 ```
 
  2. Navigate to the Project Directory
@@ -126,5 +126,3 @@ To develop an intelligent movie ticket booking assistant using Agentic AI concep
 **Tharneish K**
 
 Computer Science and Engineering Student
-
-LinkedIn: https://linkedin
